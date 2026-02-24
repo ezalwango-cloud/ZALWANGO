@@ -1,0 +1,112 @@
+body{
+    background-color:lightskyblue;
+    margin: 0;
+}
+
+/* profile */
+.profile{
+display: flex;
+justify-content: center;
+align-items: flex-start;
+min-height: 50vh;
+}
+
+/* profile card */
+.profile-card{
+    background-color:lightblue;
+    width: 1120px;
+    padding: 25px;
+    border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0,1);
+   text-align:center ;
+}
+
+/* profile img */
+.profile-img{
+    width: 200px;
+    height: 200px;
+    justify-content: left;
+}
+
+/* role */
+.role{
+    color: brown;
+    margin-top: -5px;
+}
+
+.name{
+    color:brown;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+/* skills */
+.skills-list{
+    font-size: medium;
+    color: blue;
+    padding: 0;
+}
+h3{
+    color: brown;
+    font-size: medium;
+}
+
+.skills li{
+    background: lightslategray;
+    margin: 6px 0;
+    padding: 6px;
+    border-radius: 6pxpx;
+}
+/* table */
+.table{
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+
+}
+
+table th,td{
+    border: 1px solid black;
+    padding: 8px;
+}
+
+/* footer */
+.footer{
+    background:lightseagreen;
+    padding-top: 50px;
+}
+.footer-content{
+     width: 33.3%;
+}
+.container{
+    width: 1140px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}
+h3{
+    font-size: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.footer-content p{
+    width: 150px;
+    margin: auto;
+    padding: 7px;
+}
+/* social icons */
+.social-icons{
+    text-align: center;
+    padding: 0;
+}
+.social-icons li{
+    display: inline-block;
+    text-align: center;
+    padding: 5px;
+
+}
+
+a{
+    text-decoration: solid;
+}
+a:hover{
+    color: aqua;
+}
